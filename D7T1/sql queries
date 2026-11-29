@@ -1,0 +1,9 @@
+USE navee_db;
+
+CREATE TABLE students (
+    studentId INT PRIMARY KEY,
+    studentName VARCHAR(100),
+    age INT,
+    department VARCHAR(50),
+    email VARCHAR(100)
+);
